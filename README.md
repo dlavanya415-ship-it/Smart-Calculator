@@ -1,4 +1,4 @@
-# Elegant Calculator Suite 🧮
+# Smart Calculator 🧮
 
 A modern, responsive **Standard and Scientific Calculator** built with a clean UI and smooth user experience using React and modern web technologies.
 
